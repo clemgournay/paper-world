@@ -1,0 +1,1 @@
+export const TEXTURES = ['grass', 'stone', 'water'];
